@@ -147,13 +147,4 @@ streamlit run app.py
 
 ---
 
-
-Add your screenshot here:
-
-```
-![App Screenshot](screenshot.png)
-```
-
----
-
 ⭐ If you like this project, consider giving it a star!
