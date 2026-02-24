@@ -1,143 +1,159 @@
-Time Series Stock Forecasting
+# TIME SERIES STOCK FORECASTING
 
-A complete stock price forecasting project using multiple time series models including ARIMA, SARIMA, Prophet, and LSTM.
+A stock price prediction project using ARIMA, SARIMA, Prophet, and LSTM models.  
+Built with an interactive Streamlit web application for comparing forecasts.
 
-This project was developed as part of a Data Analytics Internship to demonstrate real-world forecasting techniques on historical stock market data.
+---
 
-Project Overview
+# PROJECT OVERVIEW
 
-This project predicts future stock prices using both:
+This project predicts future stock prices using:
 
-📊 Statistical Models (ARIMA, SARIMA)
+• ARIMA  
+• SARIMA  
+• Prophet  
+• LSTM (Deep Learning)
 
-🤖 Machine Learning & Deep Learning Models (Prophet, LSTM)
+Users can:
+- Select stock symbol
+- Choose date range
+- Compare different forecasting models
+- Visualize trends and predictions
 
-An interactive Streamlit web application allows users to:
+---
 
-Select stock symbols
+# PROJECT STRUCTURE
 
-Choose date ranges
+```
+Stock_forecast_project/
+│
+├── data/
+├── models/
+├── notebooks/
+├── app.py
+├── requirements.txt
+└── README.md
+```
 
-Compare forecasting models
+---
 
-Visualize historical trends and predictions
+# DATA COLLECTION
 
-🗂 Project Structure
-1️⃣ Data Collection
+- Data Source: Yahoo Finance
+- Library Used: `yfinance`
+- Fetches historical stock price data
 
-Historical stock data fetched using Yahoo Finance API (yfinance)
+---
 
-Adjustable time range selection
+# EXPLORATORY DATA ANALYSIS
 
-2️⃣ Exploratory Data Analysis (EDA)
+- Time series visualization
+- Trend & seasonality analysis
+- Decomposition
+- Stationarity check (ADF Test)
 
-Time series visualization
+---
 
-Trend and seasonality analysis
+# 🤖 FORECASTING MODELS
 
-Time series decomposition
+## 🔹 ARIMA
+Statistical model for linear trend forecasting.
 
-Stationarity checks (ADF Test)
+## 🔹 SARIMA
+Handles seasonality in time series data.
 
-3️⃣ Forecasting Models
-🔹 ARIMA
+## 🔹 Prophet
+Developed by Meta (Facebook) for trend and seasonality detection.
 
-Captures linear trends
+## 🔹 LSTM
+Deep learning model using TensorFlow for sequence prediction.
 
-Suitable for stationary time series
+---
 
-🔹 SARIMA
-
-Handles seasonality in stock data
-
-Extension of ARIMA
-
-🔹 Prophet
-
-Developed by Facebook
-
-Handles seasonality and trend shifts effectively
-
-Easy and robust forecasting
-
-🔹 LSTM (Long Short-Term Memory)
-
-Deep learning model using TensorFlow
-
-Captures long-term dependencies
-
-Suitable for sequential time series data
-
-📊 Evaluation Metrics
+# MODEL EVALUATION
 
 Models are compared using:
 
-MAE – Mean Absolute Error
+- MAE
+- RMSE
+- MAPE
 
-RMSE – Root Mean Squared Error
+---
 
-MAPE – Mean Absolute Percentage Error
+# STREAMLIT APPLICATION
 
-These metrics help evaluate prediction accuracy.
+Interactive web app where users can:
 
-💻 Streamlit Web Application
+- Enter stock ticker (AAPL, TSLA, INFY, etc.)
+- Select forecasting model
+- Choose prediction period
+- View forecast graph
 
-The interactive app allows users to:
+---
 
-Enter stock ticker (e.g., AAPL, TSLA, INFY)
+# ⚙️ HOW TO RUN LOCALLY
 
-Select forecasting model
+## 1️⃣ Clone Repository
 
-Choose prediction period
-
-Visualize comparison between actual and predicted prices
-
-To run the app locally:
-
+```bash
 git clone https://github.com/sandhyamandlik/Stock_forecast_project.git
 cd Stock_forecast_project
+```
+
+## 2️⃣ Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+## 3️⃣ Run Streamlit App
+
+```bash
 streamlit run app.py
-🛠 Tools & Libraries Used
+```
 
-Python
+---
 
-Pandas
+# 🛠 TECHNOLOGIES USED
 
-NumPy
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Statsmodels
+- Prophet
+- TensorFlow
+- Streamlit
+- yfinance
 
-Matplotlib
+---
 
-Seaborn
+# 🎯 PROJECT OBJECTIVES
 
-Scikit-learn
+- Apply time series forecasting techniques
+- Compare statistical and deep learning models
+- Build a user-friendly forecasting tool
 
-Statsmodels (ARIMA, SARIMA)
+---
 
-Prophet
+# FUTURE IMPROVEMENTS
 
-TensorFlow (LSTM)
+- Multivariate forecasting
+- Cloud deployment
+- Real-time data integration
+- Sentiment analysis integration
 
-Streamlit
+---
 
-yfinance
 
-🎯 Project Goals
+Add your screenshot here:
 
-Apply different time series models to real stock data
+```
+![App Screenshot](screenshot.png)
+```
 
-Compare forecasting techniques
+---
 
-Build a user-friendly interactive forecasting tool
-
-Demonstrate practical data analytics skills
-
-🔮 Future Enhancements
-
-Add multivariate time series forecasting
-
-Deploy app on Streamlit Cloud
-
-Integrate real-time stock updates
-
-Add sentiment analysis using news data
+⭐ If you like this project, consider giving it a star!
